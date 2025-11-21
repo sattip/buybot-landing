@@ -1,0 +1,123 @@
+{
+    "site_name": "BuyBot",
+    "site_tagline": "Order Through Chat",
+
+    "nav_features": "Features",
+    "nav_how_it_works": "How It Works",
+    "nav_pricing": "Pricing",
+    "nav_faq": "FAQ",
+    "nav_get_started": "Get Started",
+
+    "hero_title": "Order Products Through Chat",
+    "hero_subtitle": "Connect your WooCommerce store to ChatGPT and let customers browse, ask questions, and place orders - all through natural conversation.",
+    "hero_cta": "Join the Waitlist",
+    "hero_placeholder": "Enter your email",
+    "hero_trusted": "Trusted by forward-thinking stores",
+
+    "features_title": "Everything You Need",
+    "features_subtitle": "Powerful features to transform your customer experience",
+
+    "feature_1_title": "Natural Conversations",
+    "feature_1_desc": "Customers chat naturally to find products, ask questions, and get personalized recommendations.",
+
+    "feature_2_title": "Instant Product Search",
+    "feature_2_desc": "AI-powered search understands intent and finds the perfect products from your catalog.",
+
+    "feature_3_title": "Seamless Checkout",
+    "feature_3_desc": "Complete orders through chat with secure payment links sent directly to customers.",
+
+    "feature_4_title": "24/7 Availability",
+    "feature_4_desc": "Never miss a sale. Your AI assistant works around the clock to help customers.",
+
+    "feature_5_title": "Easy Integration",
+    "feature_5_desc": "One-click WordPress plugin installation. No coding required.",
+
+    "feature_6_title": "Full Control",
+    "feature_6_desc": "Manage everything from your WooCommerce dashboard with detailed analytics.",
+
+    "how_title": "How It Works",
+    "how_subtitle": "Get started in minutes with three simple steps",
+
+    "step_1_title": "Install Plugin",
+    "step_1_desc": "Download and activate our WordPress plugin. Configure your API credentials in seconds.",
+
+    "step_2_title": "Connect ChatGPT",
+    "step_2_desc": "Import the provided schema into your custom GPT. Authentication is handled automatically.",
+
+    "step_3_title": "Start Selling",
+    "step_3_desc": "Share your GPT link with customers. They can now shop through natural conversation.",
+
+    "pricing_title": "Simple, Transparent Pricing",
+    "pricing_subtitle": "Choose the plan that fits your business",
+
+    "plan_free": "Starter",
+    "plan_free_price": "Free",
+    "plan_free_desc": "Perfect for trying out",
+    "plan_free_f1": "Up to 50 orders/month",
+    "plan_free_f2": "Basic product search",
+    "plan_free_f3": "Email support",
+    "plan_free_f4": "Community access",
+
+    "plan_pro": "Professional",
+    "plan_pro_price": "29",
+    "plan_pro_desc": "For growing businesses",
+    "plan_pro_f1": "Unlimited orders",
+    "plan_pro_f2": "Advanced search & recommendations",
+    "plan_pro_f3": "Priority support",
+    "plan_pro_f4": "Analytics dashboard",
+    "plan_pro_f5": "Custom branding",
+
+    "plan_enterprise": "Enterprise",
+    "plan_enterprise_price": "Custom",
+    "plan_enterprise_desc": "For large operations",
+    "plan_enterprise_f1": "Everything in Pro",
+    "plan_enterprise_f2": "Dedicated support",
+    "plan_enterprise_f3": "Custom integrations",
+    "plan_enterprise_f4": "SLA guarantee",
+    "plan_enterprise_f5": "On-premise option",
+
+    "btn_get_started": "Get Started",
+    "btn_contact_sales": "Contact Sales",
+    "per_month": "/month",
+    "most_popular": "Most Popular",
+
+    "faq_title": "Frequently Asked Questions",
+    "faq_subtitle": "Got questions? We've got answers",
+
+    "faq_1_q": "How does BuyBot integrate with my store?",
+    "faq_1_a": "BuyBot is a WordPress plugin that connects your WooCommerce store to ChatGPT via secure API. Installation takes less than 5 minutes with no coding required.",
+
+    "faq_2_q": "Is my customer data secure?",
+    "faq_2_a": "Yes! All data is transmitted over HTTPS with OAuth 2.0 authentication. We don't store customer data - orders go directly to your WooCommerce database.",
+
+    "faq_3_q": "Can customers complete payment through chat?",
+    "faq_3_a": "Customers receive a secure payment link to complete their purchase on your website. This ensures PCI compliance and familiar checkout experience.",
+
+    "faq_4_q": "What happens if the AI makes a mistake?",
+    "faq_4_a": "All orders must be confirmed by the customer before completion. You maintain full control through your WooCommerce dashboard to review and manage orders.",
+
+    "faq_5_q": "Can I customize what the AI says?",
+    "faq_5_a": "Yes! You can customize the GPT's personality, add specific instructions about your products, and define how it handles common questions.",
+
+    "cta_title": "Ready to Transform Your Store?",
+    "cta_subtitle": "Join hundreds of stores already using conversational commerce",
+    "cta_button": "Get Early Access",
+
+    "footer_product": "Product",
+    "footer_company": "Company",
+    "footer_legal": "Legal",
+    "footer_features": "Features",
+    "footer_pricing": "Pricing",
+    "footer_docs": "Documentation",
+    "footer_about": "About",
+    "footer_blog": "Blog",
+    "footer_contact": "Contact",
+    "footer_privacy": "Privacy Policy",
+    "footer_terms": "Terms of Service",
+    "footer_cookies": "Cookies",
+    "footer_copyright": "All rights reserved.",
+
+    "subscribe_success": "Thank you! You're on the waitlist.",
+    "subscribe_error": "Something went wrong. Please try again.",
+    "subscribe_exists": "This email is already subscribed."
+}
